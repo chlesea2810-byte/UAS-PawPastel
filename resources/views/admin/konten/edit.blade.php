@@ -53,8 +53,8 @@
         </div>
 
         <div class="mt-4 d-flex gap-2">
-            <button type="submit" class="btn btn-pastel-mint px-4">Update</button>
-            <a href="{{ route('konten.index') }}" class="btn btn-pastel-peach px-4">Batal</a>
+            <button type="submit" class="btn btn-success px-4">Update</button>
+            <a href="{{ route('konten.index') }}" class="btn btn-warning px-4">Batal</a>
         </div>
     </form>
 </div>
